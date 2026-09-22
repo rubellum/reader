@@ -3,7 +3,7 @@ module github.com/rubellum/reader
 go 1.25.10
 
 require (
-	github.com/labstack/echo/v4 v4.15.2
+	github.com/labstack/echo/v4 v4.15.3
 	github.com/yuin/goldmark v1.8.2
 )
 
